@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProgressLift.API", "ProgressLift.API\ProgressLift.API.csproj", "{1C544510-D135-4427-85FA-EFF15F63870B}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "ProgressLift.UI", "ProgressLift.UI\ProgressLift.UI.esproj", "{97D5C22C-1147-402E-8FAA-8FCD7823D411}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{76BDF9C8-649D-4495-9F8C-F04EFF797C30}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProgressLift.Domain", "ProgressLift.Domain\ProgressLift.Domain.csproj", "{4B6915EC-4615-4AC1-9756-961BA568FAE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProgressLift.Infrastructure", "ProgressLift.Infrastructure\ProgressLift.Infrastructure.csproj", "{3BF1047D-CAB0-42C4-A6AF-05FBE157774B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{4B6915EC-4615-4AC1-9756-961BA568FAE5} = {4B6915EC-4615-4AC1-9756-961BA568FAE5}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1C544510-D135-4427-85FA-EFF15F63870B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1C544510-D135-4427-85FA-EFF15F63870B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1C544510-D135-4427-85FA-EFF15F63870B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1C544510-D135-4427-85FA-EFF15F63870B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Release|Any CPU.Build.0 = Release|Any CPU
+		{97D5C22C-1147-402E-8FAA-8FCD7823D411}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{4B6915EC-4615-4AC1-9756-961BA568FAE5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B6915EC-4615-4AC1-9756-961BA568FAE5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B6915EC-4615-4AC1-9756-961BA568FAE5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B6915EC-4615-4AC1-9756-961BA568FAE5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BF1047D-CAB0-42C4-A6AF-05FBE157774B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BF1047D-CAB0-42C4-A6AF-05FBE157774B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BF1047D-CAB0-42C4-A6AF-05FBE157774B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BF1047D-CAB0-42C4-A6AF-05FBE157774B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,42 @@
+
+  <div class="page">
+    <h2>Templates</h2>
+
+    <table class="template-list-table">
+      <thead>
+        <tr>
+          <th>TEMPLATE NAME</th>
+          <th>TARGET MUSCLE GROUPS</th>
+          <th>
+            DIFFICULTY LEVEL
+            <span class="sort-arrows">
+              <span (click)="sortData('difficultyLevel', 'asc')">▲</span>
+              <span (click)="sortData('difficultyLevel', 'desc')">▼</span>
+            </span>
+          </th>
+          <th>ACTION</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let template of scheduleTemplates">
+          <td>{{ template.name }}</td>
+
+          <td>
+            {{ getTargetMuscleGroups(template) }}
+          </td>
+
+          <td>
+            {{ getDifficultyLevel(template) }}
+          </td>
+
+          <td>
+            <button mat-icon-button (click)="openSeeTemplateDialog(template)" title="See template">
+              <mat-icon>visibility</mat-icon> 
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>

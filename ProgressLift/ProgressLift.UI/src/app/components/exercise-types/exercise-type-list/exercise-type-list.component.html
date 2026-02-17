@@ -1,0 +1,63 @@
+<div class="exercise-type-card">
+  <h2>Exercise types</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>
+          NAME
+          <span class="sort-arrows">
+            <span (click)="sortData('name', 'asc')">▲</span>
+            <span (click)="sortData('name', 'desc')">▼</span>
+          </span>
+        </th>
+
+        <th>
+          DESCRIPTION
+          <span class="sort-arrows">
+            <span (click)="sortData('description', 'asc')">▲</span>
+            <span (click)="sortData('description', 'desc')">▼</span>
+          </span>
+        </th>
+
+        <th>
+          MUSCLE GROUP
+          <span class="sort-arrows">
+            <span (click)="sortData('muscleGroup', 'asc')">▲</span>
+            <span (click)="sortData('muscleGroup', 'desc')">▼</span>
+          </span>
+        </th>
+
+        <th>
+          DIFFICULTY
+          <span class="sort-arrows">
+            <span (click)="sortData('difficultyLevel', 'asc')">▲</span>
+            <span (click)="sortData('difficultyLevel', 'desc')">▼</span>
+          </span>
+        </th>
+
+        <th class="actions-column">ACTION</th>
+      </tr>
+    </thead>
+
+
+    <tbody>
+      <tr *ngFor="let type of exerciseTypes">
+        <td>{{ type.name }}</td>
+        <td>{{ type.description }}</td>
+        <td>{{ muscleGroupLabels[type.muscleGroup] }}</td>
+        <td>{{ difficultyLevelLabels[type.difficultyLevel] }}</td>
+        <td class="actions-column">
+          <button mat-icon-button (click)="openEditDialog(type)">
+            <mat-icon>edit</mat-icon>
+          </button>
+          <button mat-icon-button (click)="openDeleteDialog(type)">
+            <mat-icon>delete</mat-icon>
+          </button>
+        </td>
+      </tr>
+    </tbody>
+
+  </table>
+</div>
+

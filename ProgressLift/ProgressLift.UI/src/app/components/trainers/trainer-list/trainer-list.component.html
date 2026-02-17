@@ -1,0 +1,20 @@
+<div class="cards">
+  <mat-card *ngFor="let trainer of trainers"
+            class="trainer-card"
+            (click)="selectTrainer(trainer.id)">
+
+    <mat-card-title>
+    <img class="logo" src="assets/emptyProfilePicture.jpg" alt="Logo" width="80">
+
+      {{ trainer.firstName }} {{ trainer.lastName }}
+    </mat-card-title>
+
+    <mat-card-content>
+      <span>
+        information about trainer
+      </span>
+    </mat-card-content>
+
+  </mat-card>
+</div>
+

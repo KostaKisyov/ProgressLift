@@ -1,0 +1,49 @@
+<div class="dialog-contaner">
+  <h2 mat-dialog-title>{{ template.name }}</h2>
+
+  <div mat-dialog-content>
+    <div *ngFor="let day of template.scheduleTemplateTrainingDays">
+      <h4>{{ day.dayName }}</h4>
+      <table class="exercise-type-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>EEXERCISE</th>
+            <th>DESCRIPTION</th>
+            <th>MUSCLE GROUP</th>
+            <th>DIFFICULTY</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let ex of day.exercisesTypes; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ ex.name }}</td>
+            <td>{{ ex.description }}</td>
+            <td>{{ getMuscleGroupName(ex.muscleGroup) }}</td>
+            <td>{{ getDifficultyLevelName(ex.difficultyLevel) }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </div><div mat-dialog-actions class="dialog-actions">
+
+      <button mat-raised-button
+              color="primary"
+              type="button"
+              class="action-button"
+              (click)="useTemplate(template.id)">
+        Use Template
+      </button>
+
+      <button mat-stroked-button
+              color="warn"
+              type="button"
+              class="action-button cancel-button"
+              (click)="close()">
+        Cancel
+      </button>
+
+    </div>
+  </div>
+</div>
+
+

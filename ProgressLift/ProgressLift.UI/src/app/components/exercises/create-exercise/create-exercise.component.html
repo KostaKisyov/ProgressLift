@@ -1,0 +1,43 @@
+<form [formGroup]="exerciseForm" (ngSubmit)="onSubmit()" class="register-form">
+  <h3 class="mb-3">Create Exercise</h3>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Exercise name</mat-label>
+    <input matInput type="text" formControlName="exerciseName" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Sets(number)</mat-label>
+    <input matInput type="text" formControlName="sets" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Reps(number)</mat-label>
+    <input matInput type="text" formControlName="reps" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Weight(kg)</mat-label>
+    <input matInput type="text" formControlName="weight" />
+  </mat-form-field>
+
+  <div class="text-danger mb-2" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+
+  <div class="dialog-actions">
+
+    <button mat-raised-button color="primary" class="create-button" type="submit">
+      Create
+    </button>
+
+    <button mat-stroked-button
+            color="warn"
+            class="cancel-button"
+            type="button"
+            (click)="onCancel()">
+      Cancel
+    </button>
+
+  </div>
+</form>

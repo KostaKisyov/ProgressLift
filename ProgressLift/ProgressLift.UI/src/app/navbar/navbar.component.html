@@ -1,0 +1,33 @@
+<div class="topnav">
+  <img class="logo" src="assets/logo.jpg" alt="Logo" width="150">
+
+  <a routerLink="/app/home" *ngIf="isLoggedIn">Home</a>
+
+  <a routerLink="/app/exercise-type-page" *ngIf="isLoggedIn && role === 'Trainer'">
+    Exercise
+  </a>
+
+  <a routerLink="/app/schedule-template-page" *ngIf="isLoggedIn && role === 'Trainer'">
+    Schedule
+  </a>
+
+  <a routerLink="/app/exercise-page" *ngIf="isLoggedIn && role === 'Trainee'">
+    Exercise
+  </a>
+
+  <a routerLink="/app/schedule-page" *ngIf="isLoggedIn && role === 'Trainee'">
+    Schedule
+  </a>
+
+  <a routerLink="/app/trainers" *ngIf="isLoggedIn && role === 'Trainee'">
+    Trainers
+  </a>
+
+  <a routerLink="/login" *ngIf="!isLoggedIn">Login</a>
+  <a routerLink="/register" *ngIf="!isLoggedIn">Register</a>
+
+  <div class="nav-right">
+    <a (click)="logout()" *ngIf="isLoggedIn">Logout</a>
+  </div>
+
+</div>

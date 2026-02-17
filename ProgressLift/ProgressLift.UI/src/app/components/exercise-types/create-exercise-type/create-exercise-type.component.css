@@ -1,0 +1,60 @@
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 366px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  gap: 3px;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+  .register-form h3 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: var(--primary-color);
+  }
+
+.text-danger.mb-2 {
+  color: #d32f2f;
+  font-size: 0.875rem;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+.register-form .dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.create-button {
+  width: 100%;
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  height: 44px;
+  font-weight: 500;
+  border-radius: 8px;
+  margin-top: 10px;
+  transition: background-color 0.3s
+}
+
+  .create-button:hover {
+    background-color: var(--primary-dark) !important;
+  }
+
+
+.cancel-button {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: var(--primary-color) !important;
+  height: 44px;
+  font-weight: 500;
+  border-radius: 8px;
+  margin-top: 10px;
+}

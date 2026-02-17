@@ -1,0 +1,18 @@
+<div class="dialog-card">
+  <h2>Delete Exercise</h2>
+
+  <mat-card class="exercise-card">
+    <mat-card-title>{{ exercise.exerciseName }}</mat-card-title>
+
+    <mat-card-content>
+      <span>Sets: <strong>{{ exercise.sets }}</strong></span> |
+      <span>Reps: <strong>{{ exercise.reps }}</strong></span> |
+      <span>Weight: <strong>{{ exercise.weight }} kg</strong></span>
+    </mat-card-content>
+  </mat-card>
+
+  <div class="dialog-actions">
+    <button mat-raised-button class="delete-button" (click)="onDelete()">Delete</button>
+    <button mat-button class="cancel-button" (click)="onCancel()">Cancel</button>
+  </div>
+</div>

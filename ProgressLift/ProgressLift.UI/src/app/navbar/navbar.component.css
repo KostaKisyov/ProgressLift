@@ -1,0 +1,74 @@
+.topnav {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: flex-start;
+  gap: 35px;
+  padding: 5px 30px;
+  background: #ffffff;
+  backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  z-index: 100;
+  position: relative;
+}
+
+  .topnav a {
+    color: #111;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 8px 0;
+    position: relative;
+    transition: color 0.25s ease;
+  }
+
+    .topnav a::after {
+      content: "";
+      position: absolute;
+      bottom: -2px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 2px;
+      background: #007aff; /* Apple blue */
+      border-radius: 2px;
+      transition: width 0.25s ease;
+    }
+
+    .topnav a:hover {
+      color: #007aff;
+    }
+
+      .topnav a:hover::after {
+        width: 100%;
+      }
+
+    .topnav a.active {
+      color: #007aff;
+    }
+
+      .topnav a.active::after {
+        width: 100%;
+      }
+
+  .topnav img.logo {
+    height: 25px;
+    width: auto;
+    padding: 5px;
+  }
+
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 30px;
+}
+
+.nav-right {
+  margin-left: auto;
+  display: flex;
+  gap: 30px;
+  cursor: pointer;
+}

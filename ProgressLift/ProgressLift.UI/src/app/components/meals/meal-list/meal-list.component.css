@@ -1,0 +1,62 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Roboto, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 2rem;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.meal-card {
+  width: 420px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: #e7e7e7;
+}
+
+mat-card-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 1px;
+  color: #222;
+}
+
+mat-card-content {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+  mat-card-content span {
+    text-align: center;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+    mat-card-content span strong {
+      display: block;
+      margin-top: 5px;
+      font-weight: 600;
+    }

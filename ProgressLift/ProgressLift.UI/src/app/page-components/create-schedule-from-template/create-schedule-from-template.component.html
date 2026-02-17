@@ -1,0 +1,64 @@
+<div class="main-container">
+
+  <form *ngIf="scheduleForm"
+        [formGroup]="scheduleForm"
+        (ngSubmit)="onSubmit()">
+
+    <mat-card class="schedule-card">
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Schedule name</mat-label>
+        <input matInput formControlName="name">
+      </mat-form-field>
+
+      <button mat-raised-button
+              color="primary"
+              type="submit"
+              class="submit-btn">
+        Create schedule
+      </button>
+    </mat-card>
+
+    <div formArrayName="days"
+         class="cards-container">
+
+      <mat-card class="day-card"
+                *ngFor="let day of days.controls; let i = index"
+                [formGroupName]="i">
+
+        <h3 class="day-title">
+          {{ day.get('dayName')?.value }}
+        </h3>
+
+        <div formArrayName="exercises">
+          <div class="exercise-row"
+               *ngFor="let ex of exercises(i).controls; let j = index"
+               [formGroupName]="j">
+
+            <div class="exercise-name">
+              {{ ex.get('exerciseName')?.value }}
+            </div>
+
+            <mat-form-field appearance="outline" class="small-field">
+              <mat-label>Sets</mat-label>
+              <input matInput type="number" formControlName="sets">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline" class="small-field">
+              <mat-label>Reps</mat-label>
+              <input matInput type="number" formControlName="reps">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline" class="small-field">
+              <mat-label>Weight</mat-label>
+              <input matInput type="number" formControlName="weight">
+            </mat-form-field>
+
+          </div>
+        </div>
+
+      </mat-card>
+    </div>
+
+  </form>
+
+</div>

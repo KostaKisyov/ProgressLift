@@ -1,0 +1,89 @@
+ .page h2 {
+    margin-bottom: 24px;
+    font-size: 1.4rem;
+    font-weight: 500;
+    text-align: center;
+    color: var(--primary-color);
+  }
+
+.template-list-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+  .template-list-table th,
+  .template-list-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 2px solid #e5e5e5;
+    border-right: 1px solid #e5e5e5;
+  }
+
+  .template-list-table th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #e0e0e0;
+  }
+
+    .template-list-table th:last-child,
+    .template-list-table td:last-child {
+      border-right: none;
+    }
+
+  .template-list-table td {
+    border-bottom: 1px solid #e0e0e0;
+    color: #555;
+    font-size: 0.95rem;
+  }
+
+  .template-list-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .template-list-table tbody tr:hover {
+    background-color: #fafafa;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+
+  .template-list-table th:nth-child(4),
+  .template-list-table td:nth-child(4) {
+    width: 40px;
+    padding: 4px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  .template-list-table button.mat-icon-button {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1976d2;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s;
+  }
+
+    .template-list-table button.mat-icon-button:hover {
+      background-color: #1565c0;
+    }
+
+.sort-arrows span {
+  cursor: pointer;
+}
+
+  .sort-arrows span:hover {
+    color: var(--primary-color);
+  }

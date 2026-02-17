@@ -1,0 +1,75 @@
+<div class="main-container">
+  <form [formGroup]="scheduleForm" (ngSubmit)="onSubmit()">
+
+    <div class="header-controls">
+      <mat-form-field appearance="fill" class="template-name-field">
+        <mat-label>Schedule name</mat-label>
+        <input matInput formControlName="name">
+      </mat-form-field>
+    
+      <button mat-raised-button color="primary" type="submit">
+        Save Schedule
+      </button>
+    </div>
+
+    <button mat-raised-button
+            type="button"
+            class="add-day-button"
+            (click)="addTrainingDay()">
+      Add workout day +
+    </button>
+
+    <div class="workouts-container" formArrayName="scheduleTrainingDays">
+
+      <div class="workout-column"
+           *ngFor="let day of trainingDays.controls; let i = index"
+           [formGroupName]="i">
+
+        <div class="workout-title">
+          Workout {{ i + 1 }}
+
+          <button type="button"
+                  class="remove-day-btn"
+                  (click)="removeTrainingDay(i)">
+            ✕
+          </button>
+        </div>
+
+        <mat-form-field appearance="fill" class="day-name-field">
+          <mat-label>Day name</mat-label>
+          <input matInput formControlName="dayName" placeholder="e.g. Chest & Triceps">
+        </mat-form-field>
+
+        <button mat-stroked-button
+                type="button"
+                class="add-exercise-btn"
+                (click)="addExercise(i)">
+          Add exercise +
+        </button>
+
+        <div formArrayName="exercises" class="exercise-list">
+
+          <div class="exercise-row"
+               *ngFor="let ex of getExercises(i).controls; let j = index"
+               [formGroupName]="j">
+
+            <mat-form-field appearance="fill" class="exercise-field">
+              <mat-label>Select exercise</mat-label>
+              <mat-select formControlName="exerciseName">
+                <mat-option *ngFor="let exercise of exercisesList" [value]="exercise">
+                  {{ exercise.exerciseName }} | {{ exercise.sets }} x {{ exercise.reps }} | {{ exercise.weight }}kg
+                </mat-option>
+              </mat-select>
+            </mat-form-field>
+
+            <button type="button"
+                    class="remove-exercise-btn"
+                    (click)="removeExercise(i, j)">
+              ✕
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </form>
+</div>

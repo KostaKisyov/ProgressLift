@@ -1,0 +1,27 @@
+<div class="container">
+  <h2>Exercises</h2>
+
+  <div class="cards">
+    <mat-card *ngFor="let exercise of exercises" class="exercise-card">
+
+      <mat-card-title>{{ exercise.exerciseName }}</mat-card-title>
+
+      <mat-card-content class="card-content">
+        <span>Sets: <strong>{{ exercise.sets }}</strong></span>
+        <span>Reps: <strong>{{ exercise.reps }}</strong></span>
+        <span>Weight: <strong>{{ exercise.weight }} kg</strong></span>
+      </mat-card-content>
+
+      <div class="card-actions">
+        <button mat-icon-button color="primary" (click)="openEditDialog(exercise)">
+          <mat-icon>edit</mat-icon>
+        </button>
+        <button mat-icon-button color="warn" (click)="openDeleteDialog(exercise)">
+          <mat-icon>delete</mat-icon>
+        </button>
+      </div>
+
+    </mat-card>
+  </div>
+</div>
+

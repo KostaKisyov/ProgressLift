@@ -1,0 +1,126 @@
+.header-controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.template-name-field {
+  width: 87%;
+  margin-bottom: 16px;
+}
+
+.header-controls button {
+  width: 13%;
+  height: 56px;
+  padding: 12px;
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+  .header-controls button:hover {
+    background-color: var(--primary-dark) !important;
+  }
+
+.add-day-button {
+  width: 10%;
+  height: 45px;
+  padding: 12px;
+  margin-bottom: 16px;
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+  .add-day-button:hover {
+    background-color: var(--primary-dark) !important;
+  }
+
+.workouts-container {
+  display: flex;
+  overflow-x: auto;
+  border-top: 1px solid #ddd;
+}
+
+.workout-column {
+  width: 500px;
+  padding: 14px;
+  border-right: 1px solid #ddd;
+  box-sizing: border-box;
+  display: block;
+  flex-shrink: 0;
+}
+
+.workout-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.remove-day-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  align-self: center;
+  cursor: pointer;
+}
+
+.day-name-field {
+  width: 100%;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.exercise-list {
+  display: block;
+}
+
+.exercise-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.exercise-field {
+  width: 100%;
+  display: block;
+}
+
+.remove-exercise-btn {
+  background: none;
+  border: none;
+  font-size: 16px;
+  align-self: center;
+  cursor: pointer;
+  line-height: 1;
+  margin-top: -12px;
+}
+
+.add-exercise-btn {
+  width: 100%;
+  height: 40px;
+  padding: 12px;
+  margin-bottom: 16px;
+  background-color: var(--primary-color) !important;
+  color: #fff !important;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+  .add-exercise-btn:hover {
+    background-color: var(--primary-dark) !important;
+  }

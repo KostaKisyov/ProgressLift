@@ -1,0 +1,6 @@
+@ProgressLift.API_HostAddress = http://localhost:5042
+
+GET {{ProgressLift.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

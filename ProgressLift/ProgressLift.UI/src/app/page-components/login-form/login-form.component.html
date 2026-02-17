@@ -1,0 +1,48 @@
+<div class="login-container-background">
+
+
+  <div class="login-container">
+
+  <img class="logo" src="assets/logo.jpg" alt="Logo" width="150">
+
+    <h2>Login</h2>
+
+    <mat-card *ngIf="invalidLogin" class="error-card">
+      Invalid email or password.
+    </mat-card>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Email address</mat-label>
+        <input matInput formControlName="email" placeholder="Enter your email" />
+        <mat-error *ngIf="loginForm.get('email')?.hasError('required')">
+          Email is required.
+        </mat-error>
+        <mat-error *ngIf="loginForm.get('email')?.hasError('email')">
+          Please enter a valid email.
+        </mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="fill" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password" placeholder="Enter your password" />
+        <mat-error *ngIf="loginForm.get('password')?.hasError('required')">
+          Password is required.
+        </mat-error>
+      </mat-form-field>
+
+      <button mat-raised-button class="full-width login-button" type="submit">
+        Log in
+      </button>
+
+      <button mat-button
+              type="button"
+              class="full-width register-button"
+              (click)="goToRegister()">
+        Create an account
+      </button>
+
+    </form>
+  </div>
+</div>

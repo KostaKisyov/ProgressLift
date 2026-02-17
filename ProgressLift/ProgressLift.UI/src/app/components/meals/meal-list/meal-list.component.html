@@ -1,0 +1,23 @@
+<div class="container">
+  <h2>Meals</h2>
+
+  <p class="welcome">
+    {{ firstName }} {{ lastName }}, your meals are listed below.
+  </p>
+
+  <div class="cards">
+    <mat-card *ngFor="let meal of meals" class="meal-card">
+      <mat-card-header>
+        <mat-card-title>{{ meal.mealName }}</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>
+          <strong>Calories:</strong> {{ meal.calories }} kcal |
+          <strong>Carbs:</strong> {{ meal.carbohydrates }} g |
+          <strong>Proteins:</strong> {{ meal.protein }} g |
+          <strong>Fats</strong> {{ meal.fats }} g
+        </p>
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>

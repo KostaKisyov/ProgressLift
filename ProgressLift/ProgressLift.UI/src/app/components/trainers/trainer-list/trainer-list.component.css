@@ -1,0 +1,54 @@
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  width: 100%;
+  margin: 12px;
+  justify-content: flex-start;
+}
+
+.trainer-card {
+  width: 300px;
+  height: 210px;
+  border-radius: 10px;
+  background-color: white;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 10px 10px 50px rgba(0, 0, 0, 0.08);
+}
+
+  .trainer-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  }
+
+mat-card-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #222;
+  padding: 15px;
+  text-align: center;
+}
+
+img.logo {
+  display: block;
+  margin: 15px auto 10px auto;
+  max-width: 150px;
+  height: auto;
+}
+
+mat-card-content {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 8px;
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+}
+
+  mat-card-content span strong {
+    display: block;
+    margin-top: 2px;
+    font-weight: 600;
+  }

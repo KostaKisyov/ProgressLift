@@ -1,0 +1,53 @@
+<form [formGroup]="exerciseTypeForm"
+      (ngSubmit)="onSubmit()"
+      class="register-form">
+
+  <h3 class="mb-3">Create Exercise Type</h3>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Exercise name</mat-label>
+    <input matInput type="text" formControlName="name" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Description</mat-label>
+    <input matInput type="text" formControlName="description" />
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Muscle Group</mat-label>
+    <mat-select formControlName="muscleGroup">
+      <mat-option *ngFor="let mg of muscleGroups" [value]="mg">
+        {{ muscleGroupLabels[mg] }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <mat-form-field appearance="fill" class="full-width">
+    <mat-label>Difficulty Level</mat-label>
+    <mat-select formControlName="difficultyLevel">
+      <mat-option *ngFor="let dl of difficultyLevels" [value]="dl">
+        {{ difficultyLevelLabels[dl] }}
+      </mat-option>
+    </mat-select>
+  </mat-form-field>
+
+  <div class="text-danger mb-2" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+
+  <div class="dialog-actions">
+    <button mat-raised-button
+            class="full-width create-button"
+            type="submit">
+      Create
+    </button>
+    <button mat-stroked-button
+            color="warn"
+            class="full-width action-button cancel-button"
+            type="button"
+            (click)="onCancel()">
+      Cancel
+    </button>
+  </div>
+</form>
